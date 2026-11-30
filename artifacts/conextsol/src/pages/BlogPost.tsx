@@ -10,7 +10,7 @@ import { motion } from 'framer-motion';
 
 export default function BlogPost() {
   const { slug } = useParams();
-  const post = blogPosts.find(p => p.slug === slug);
+  const post = blogPosts.find(p => p?.slug === slug);
 
   if (!post) {
     return <NotFound />;
