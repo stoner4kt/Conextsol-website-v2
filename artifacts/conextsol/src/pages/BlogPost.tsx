@@ -25,7 +25,7 @@ export default function BlogPost() {
     "dateModified": post.lastUpdated || "2026-03-15",
     "author": {
       "@type": "Organization",
-      "name": "Connextsol",
+      "name": "Conextsol",
       "url": "https://conextsol.co.za"
     },
     "publisher": {
