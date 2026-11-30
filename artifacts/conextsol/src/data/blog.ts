@@ -989,7 +989,7 @@ export const blogPosts = [
 <h2>Conclusion</h2>
 <p>Choose Google Ads first if your business needs targeted visibility and enquiries quickly, has a specific promotion to support, or wants to test demand while its organic presence is still developing. Choose SEO first if you can invest in the long term, have useful expertise to share, and want to build a website and content library that can attract visitors without paying for each click. Neither option guarantees a particular number of leads or a fixed return; the right decision depends on your market, website, budget, and business priorities.</p>
 <p>For a strategy that connects immediate campaigns with a stronger organic foundation, explore <a href="/services/google-ads-management">Google Ads management</a> and <a href="/services/website-design">website design with SEO foundations</a>. If you would like to discuss which approach makes sense for your business, <a href="/contact">contact Conextsol</a>.</p>`
-  }
+  },
   {
     slug: 'what-is-website-maintenance-south-africa',
     title: 'What is Website Maintenance? Why Your South African Business Cannot Ignore It',
