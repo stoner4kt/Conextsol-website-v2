@@ -18,19 +18,19 @@ export default function BlogPost() {
 
   const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     "headline": post.title,
     "description": post.metaDescription,
     "datePublished": post.publishedIsoDate || "2026-03-01",
     "dateModified": post.lastUpdated || "2026-03-15",
     "author": {
       "@type": "Organization",
-      "name": "Conextsol",
+      "name": "Connextsol",
       "url": "https://conextsol.co.za"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Conextsol",
+      "name": "Connextsol",
       "logo": {
         "@type": "ImageObject",
         "url": "https://conextsol.co.za/logo.png"
