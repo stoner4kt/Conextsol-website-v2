@@ -30,7 +30,7 @@ export default function BlogPost() {
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Connextsol",
+      "name": "Conextsol",
       "logo": {
         "@type": "ImageObject",
         "url": "https://conextsol.co.za/logo.png"
