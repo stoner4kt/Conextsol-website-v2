@@ -5,18 +5,18 @@ import heroImg from '@assets/hero.jpg';
 const professionalBoundariesPost = {
   slug: 'professional-boundaries-brand-integrity',
   title: 'Protecting Your Peace: The Value of Professional Boundaries in Web Design',
-  excerpt: 'Why clear client standards, transparency, and mutual respect lead to better websites and stronger partnerships. Insights from Connextsol, a Cape Town web design and digital marketing agency.',
+  excerpt: 'Why clear client standards, transparency, and mutual respect lead to better websites and stronger partnerships. Insights from Conextsol, a Cape Town web design and digital marketing agency.',
   date: 'November 30, 2026',
   publishedIsoDate: '2026-11-30',
   lastUpdated: '2026-11-30',
   readTime: '5 min read',
   category: 'Business Strategy',
   image: blog2,
-  metaTitle: 'Professional Boundaries in Web Design: Why Brand Integrity Matters | Connextsol Cape Town',
-  metaDescription: 'Why clear client standards, transparency, and mutual respect lead to better websites and stronger partnerships. Insights from Connextsol, a Cape Town web design and digital marketing agency.',
+  metaTitle: 'Professional Boundaries in Web Design: Why Brand Integrity Matters | Conextsol Cape Town',
+  metaDescription: 'Why clear client standards, transparency, and mutual respect lead to better websites and stronger partnerships. Insights from Conextsol, a Cape Town web design and digital marketing agency.',
   content: `
 <h1>Protecting Your Peace: The Value of Professional Boundaries in Web Design</h1>
-<p>A great website is never just a technical deliverable. Behind every successful web design or digital marketing project in Cape Town is a working relationship, and the quality of that relationship shapes the quality of the result. At Connextsol, we believe lasting success depends on shared values as much as on skill.</p>
+<p>A great website is never just a technical deliverable. Behind every successful web design or digital marketing project in Cape Town is a working relationship, and the quality of that relationship shapes the quality of the result. At Conextsol, we believe lasting success depends on shared values as much as on skill.</p>
 
 <h2>Why Client Relationships Need More Than Deliverables</h2>
 <p>Design files, code, and campaign reports are what clients see at the end of a project. What gets them there is alignment, clear communication, and mutual respect. When those are present, projects run smoothly, feedback is constructive, and the final product reflects everyone's best thinking.</p>
@@ -45,7 +45,7 @@ const professionalBoundariesPost = {
 
 <h2>Work With a Web Design Agency That Puts Professionalism First</h2>
 <p>If you're looking for a web design and digital marketing partner in Cape Town who values transparency, respect, and long-term collaboration, we'd love to hear about your project.</p>
-<p><a href="/contact" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 font-bold text-primary-foreground shadow-md transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Contact Connextsol today to start the conversation</a></p>
+<p><a href="/contact" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 font-bold text-primary-foreground shadow-md transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">Contact Conextsol today to start the conversation</a></p>
 `
 };
 
