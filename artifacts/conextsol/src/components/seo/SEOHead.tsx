@@ -23,7 +23,7 @@ export function SEOHead({
   breadcrumbLabels = {},
 }: SEOHeadProps) {
   const [location] = useLocation();
-  const fullTitle = title.includes("Conextsol") || title.includes("Connextsol")
+  const fullTitle = title.includes("Conextsol")
     ? title
     : `${title} | Conextsol`;
   const path = canonicalUrl || location || "/";
@@ -50,7 +50,7 @@ export function SEOHead({
       <meta property="og:url" content={url} />
       <meta property="og:type" content={type} />
       <meta property="og:image" content={image} />
-      <meta property="og:site_name" content="Connextsol" />
+      <meta property="og:site_name" content="Conextsol" />
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image" />
