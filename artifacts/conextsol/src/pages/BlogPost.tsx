@@ -10,7 +10,7 @@ import { motion } from 'framer-motion';
 
 export default function BlogPost() {
   const { slug } = useParams();
-  const post = blogPosts.find(p => p.slug === slug);
+  const post = blogPosts.find(p => p?.slug === slug);
 
   if (!post) {
     return <NotFound />;
@@ -18,7 +18,7 @@ export default function BlogPost() {
 
   const articleSchema = {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     "headline": post.title,
     "description": post.metaDescription,
     "datePublished": post.publishedIsoDate || "2026-03-01",

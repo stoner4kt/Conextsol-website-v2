@@ -25,6 +25,7 @@ const routesToPrerender = [
   '/blog/custom-software-vs-off-the-shelf-which-is-right-for-your-business',
   '/blog/appliance-911-case-study',
   '/blog/marvin-appliance-repairs-case-study',
+  '/blog/professional-boundaries-brand-integrity',
   '/faq',
   '/contact',
   '/privacy-policy',
